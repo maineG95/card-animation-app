@@ -1,0 +1,87 @@
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-3);
+    margin:8px 0;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-1);
+    width: 180px;   
+    height: 45px;    
+    font-size: 16px;
+    padding: 10px 18px;
+    border-radius: 10px;
+    border: none;
+    font-weight: 500;
+    color: white;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+
+/* DEAL (Green) */
+.deal {
+  background: linear-gradient(135deg, #166534, #22c55e);
+}
+
+/* FLIP FRONT (Blue) */
+.flip-front {
+  background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+}
+
+/* FLIP BACK (Orange) */
+.flip-back {
+  background: linear-gradient(135deg, #92400e, #f59e0b);
+}
+
+/* REMOVE (Red) */
+.remove {
+  background: linear-gradient(135deg, #7f1d1d, #ef4444);
+}
+
+.btn svg{
+  width: 22px;
+  height: 22px;
+}
+
+/* Tablet: slightly smaller buttons */
+@media (max-width: 1024px) {
+  .btn {
+    width: 150px;
+    height: 40px;
+    font-size: 14px;
+    padding: 8px 14px;
+  }
+  .btn svg{
+    width: 22px;
+    height: 22px;
+  }
+}
+
+/* Mobile: even smaller but still in a row */
+@media (max-width: 600px) {
+  .controls {
+    gap: 4px;
+    flex-wrap: nowrap;
+  }
+
+  .btn {
+    gap: 2px;
+    width: 65px;   
+    height: 25px;    
+    font-size: 10px;
+    padding:2px;
+    border-radius: 4px;
+  }
+
+  .btn svg {
+    width: 10px; 
+    height: 10px;
+  }
+}
